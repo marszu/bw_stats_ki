@@ -1,0 +1,19 @@
+id,label,category,region,postal_code,latitude,longitude,count,notes
+SAMPLE-001,Stuttgart Mitte (Sample),Sporting,Stuttgart,70173,48.7758,9.1829,14,Synthetic demo entry
+SAMPLE-002,Stuttgart Bad Cannstatt (Sample),Hunting,Stuttgart,70372,48.8054,9.2165,9,Synthetic demo entry
+SAMPLE-003,Stuttgart Vaihingen (Sample),Sporting,Stuttgart,70563,48.7294,9.1088,11,Synthetic demo entry
+SAMPLE-004,Karlsruhe Innenstadt (Sample),Sporting,Karlsruhe,76133,49.0069,8.4037,16,Synthetic demo entry
+SAMPLE-005,Karlsruhe Durlach (Sample),Collector,Karlsruhe,76227,48.9990,8.4720,6,Synthetic demo entry
+SAMPLE-006,Mannheim Quadrate (Sample),Sporting,Mannheim,68161,49.4875,8.4660,18,Synthetic demo entry
+SAMPLE-007,Heidelberg Altstadt (Sample),Hunting,Heidelberg,69117,49.4122,8.7100,8,Synthetic demo entry
+SAMPLE-008,Freiburg Altstadt (Sample),Hunting,Freiburg,79098,47.9990,7.8421,15,Synthetic demo entry
+SAMPLE-009,Freiburg Wiehre (Sample),Sporting,Freiburg,79100,47.9885,7.8505,7,Synthetic demo entry
+SAMPLE-010,Ulm Mitte (Sample),Sporting,Ulm,89073,48.4011,9.9876,12,Synthetic demo entry
+SAMPLE-011,Heilbronn Zentrum (Sample),Hunting,Heilbronn,74072,49.1427,9.2109,10,Synthetic demo entry
+SAMPLE-012,Pforzheim Nord (Sample),Collector,Pforzheim,75172,48.8922,8.6946,5,Synthetic demo entry
+SAMPLE-013,Reutlingen Mitte (Sample),Hunting,Reutlingen,72764,48.4914,9.2043,9,Synthetic demo entry
+SAMPLE-014,Tuebingen Zentrum (Sample),Sporting,Tuebingen,72070,48.5216,9.0576,7,Synthetic demo entry
+SAMPLE-015,Konstanz Altstadt (Sample),Sporting,Konstanz,78462,47.6603,9.1758,11,Synthetic demo entry
+SAMPLE-016,Esslingen am Neckar (Sample),Hunting,Esslingen,73728,48.7396,9.3097,8,Synthetic demo entry
+SAMPLE-017,Ludwigsburg Mitte (Sample),Sporting,Ludwigsburg,71634,48.8973,9.1920,13,Synthetic demo entry
+SAMPLE-018,Offenburg Zentrum (Sample),Hunting,Offenburg,77652,48.4735,7.9447,10,Synthetic demo entry
