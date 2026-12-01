@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "Parkbauten",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3857" } },
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "Name": "Cannstatter Carré", "Parkplatzkapazität (Gesamt)": "631" }, "geometry": { "type": "Point", "coordinates": [ 1026545.278482288937084, 6241241.096434094011784 ] } },
+{ "type": "Feature", "properties": { "id": 2, "Name": "Wilhelmsplatz", "Parkplatzkapazität (Gesamt)": "362" }, "geometry": { "type": "Point", "coordinates": [ 1025928.137856659246609, 6241387.940184243954718 ] } },
+{ "type": "Feature", "properties": { "id": 3, "Name": "König-Karl-Passage", "Parkplatzkapazität (Gesamt)": "156" }, "geometry": { "type": "Point", "coordinates": [ 1025797.16910652583465, 6241483.190184339880943 ] } },
+{ "type": "Feature", "properties": { "id": 4, "Name": "Mühlgrün", "Parkplatzkapazität (Gesamt)": "190" }, "geometry": { "type": "Point", "coordinates": [ 1025772.364419000106864, 6242204.510497577488422 ] } },
+{ "type": "Feature", "properties": { "id": 5, "Name": "Kursaal", "Parkplatzkapazität (Gesamt)": "136" }, "geometry": { "type": "Point", "coordinates": [ 1026567.106607311288826, 6242296.783935171552002 ] } },
+{ "type": "Feature", "properties": { "id": 6, "Name": "Krankenhaus Bad Canstatt", "Parkplatzkapazität (Gesamt)": "74" }, "geometry": { "type": "Point", "coordinates": [ 1028110.921116525772959, 6242724.461603011004627 ] } }
+]
+}
